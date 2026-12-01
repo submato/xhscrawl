@@ -42,10 +42,10 @@ Email: lukalaoban@gmail.com
 
 接口文档：https://dataflow.apifox.cn/
 
-后台：https://dataflowserver.org （如使用chrome浏览器出现安全提醒，请切换浏览器）
+后台：https://dataflowserver.org/?utm_source=github&utm_medium=repo&utm_campaign=xhs_mcp&utm_content=xhscrawl_readme （如使用chrome浏览器出现安全提醒，请切换浏览器）
 
 **云端直连小红书 MCP（零安装，Cursor / Claude Code / Cherry Studio / Trae 直接配置）：**
-- 远程 MCP 端点（Streamable HTTP）：`https://dataflowserver.org/mcp`
+- 远程 MCP 端点（Streamable HTTP）：`https://dataflowserver.org/mcp?src=xhscrawl`
 - 开源仓库与配置说明：https://github.com/submato/apiserver-xhs-mcp
 - 无需小红书账号、无需 Cookie、无需本地装 Playwright，填入 `Authorization: Bearer YOUR_DATAFLOW_TOKEN` 即可直接搜笔记、看详情、拉评论和查达人。
 
