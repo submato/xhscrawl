@@ -32,7 +32,7 @@
 
 # 作者提供的服务
 
-## 1.在线获取xhs数据等
+## 1.在线获取xhs数据等（REST API & 云端托管 MCP）
 
 在线获取xhs数据，无需提供账号，无需考虑封控 等
 
@@ -43,6 +43,11 @@ Email: lukalaoban@gmail.com
 接口文档：https://dataflow.apifox.cn/
 
 后台：https://dataflowserver.org （如使用chrome浏览器出现安全提醒，请切换浏览器）
+
+**云端直连小红书 MCP（零安装，Cursor / Claude Code / Cherry Studio / Trae 直接配置）：**
+- 远程 MCP 端点（Streamable HTTP）：`https://dataflowserver.org/mcp`
+- 开源仓库与配置说明：https://github.com/submato/apiserver-xhs-mcp
+- 无需小红书账号、无需 Cookie、无需本地装 Playwright，填入 `Authorization: Bearer YOUR_DATAFLOW_TOKEN` 即可直接搜笔记、看详情、拉评论和查达人。
 
 同时我们寻求其他更多平台、价格更低的api供应商合作
 
