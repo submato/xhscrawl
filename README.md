@@ -49,6 +49,31 @@ Email: lukalaoban@gmail.com
 - 开源仓库与配置说明：https://github.com/submato/apiserver-xhs-mcp
 - 无需小红书账号、无需 Cookie、无需本地装 Playwright，填入 `Authorization: Bearer YOUR_DATAFLOW_TOKEN` 即可直接搜笔记、看详情、拉评论和查达人。
 
+**高频批量采集 / 团队月包（按量 ¥10 起，月度流量包 60万～1,200万 Token 低至 5 折）：**
+- [小红书评论批量采集 API（一级评论 + 子评论高并发）](https://dataflowserver.org/guides/xiaohongshu-comment-api/?utm_source=github&utm_medium=repo&utm_campaign=xhs_api&utm_content=xhscrawl_comment_guide)
+- [小红书关键词搜索 & 笔记详情批量 API](https://dataflowserver.org/guides/xiaohongshu-search-notes-api/?utm_source=github&utm_medium=repo&utm_campaign=xhs_api&utm_content=xhscrawl_search_guide)
+- [小红书达人主页与全部笔记采集 API](https://dataflowserver.org/guides/xiaohongshu-creator-data-api/?utm_source=github&utm_medium=repo&utm_campaign=xhs_api&utm_content=xhscrawl_creator_guide)
+
+```python
+import requests
+
+HEADERS = {"Authorization": "Token YOUR_DATAFLOW_TOKEN"}
+# 1) 关键词搜笔记（免 Cookie / 免 x-s）
+notes = requests.get(
+    "https://dataflowserver.org/api/xhs/v2/appsearch",
+    headers=HEADERS,
+    params={"keyword": "防晒霜测评", "page": 1, "sort": "最多点赞"},
+    timeout=30,
+).json()
+# 2) 拉取笔记一级评论
+comments = requests.get(
+    "https://dataflowserver.org/api/xhs/v2/getcomment",
+    headers=HEADERS,
+    params={"noteId": "TARGET_NOTE_ID", "sort": "最新"},
+    timeout=30,
+).json()
+```
+
 同时我们寻求其他更多平台、价格更低的api供应商合作
 
 
